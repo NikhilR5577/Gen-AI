@@ -1,0 +1,20 @@
+RAG (Retrival-Augmented Generation) is a technique that combines a Large Language 
+Model (LLM) with an external knowledge source so the model can answer questions 
+using information that was not part of its training data.
+
+St1: User Uploads Study Material
+St2: Documents Loading : we also clean a Document 
+St3: Text Splitting(Chunking) : Documents too large for LLM context windows
+Chunks imporve retrival accuracy.
+St4: Embedding Generation : chunks->vector embeddings
+St5: Vector Database Storage
+St6: User Asks a Questions
+St7: Query Embedding: the question->embeddings
+St8: Similarity Search: vector database perfroms semantic similarity search
+St9: Retriver Components: retriver seclects the top k relevant chunks from the context.
+St10: LLM answers: Based on the context the LLM answers.
+
+RAG -> Document Loader
+    -> Text Splitter
+    -> Database
+    -> Retriver
